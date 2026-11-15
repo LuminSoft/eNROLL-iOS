@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "dot-ios-sdk-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/innovatrics/dot-ios-sdk-spm.git",
+      "state" : {
+        "revision" : "5f77e8a9d4fe6e53389f031e3417b17a470171b0",
+        "version" : "9.0.2"
+      }
+    }
+  ],
+  "version" : 2
+}
