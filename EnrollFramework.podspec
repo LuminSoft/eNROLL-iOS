@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'EnrollFramework'
-  s.version          = "3.0.27"
+  s.version          = "3.0.28"
   s.summary          = 'eNROLL iOS Framework'
 
 # This description is used to generate tags and improve search results.
