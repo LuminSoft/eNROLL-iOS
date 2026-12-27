@@ -31,7 +31,7 @@ let package = Package(
 
        .binaryTarget(
            name: "EnrollFramework",
-           path: "3.0.28/EnrollFramework.xcframework"
+           path: "3.0.29/EnrollFramework.xcframework"
        ),
 
        .target(
